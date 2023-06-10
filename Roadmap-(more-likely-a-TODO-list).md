@@ -3,6 +3,7 @@ This is a non-extensive roadmap for Norman DB
 ## Commander
 - [x] Setup API skeleton
 - [x] Job system for ingestion
+- [ ] State Machine Replication for recovery
 - [ ] Schema creation/update/deletion
 - [ ] Table creation/update/deletion
 - [ ] Setup `Cluster` concept
