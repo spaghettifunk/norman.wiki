@@ -8,6 +8,12 @@ This is a non-extensive roadmap for Norman DB
 - [ ] Setup `Cluster` concept
 - [ ] Setup `Tenant` concept
 - [ ] Setup the retention management for Segments
+- [ ] Leader election for multiple `Commander` services
+- [ ] Segment replication on multiple `Storage` servers
+- [ ] Rebalancing coordination of segments
+- [ ] Coordinate and update the list of segments to be "used" for querying
+- [ ] System to "drop" the segments 
+- [ ] Scheduler of compaction process
 
 ## Broker
 - [x] Setup API skeleton
@@ -24,7 +30,13 @@ This is a non-extensive roadmap for Norman DB
 - [x] Realtime ingestion
 - [ ] Offline ingestion
 - [ ] Setup deep-storage for segments
+- [ ] Tiered storage
+  - [ ] `hot` segments are in memory cache
+  - [ ] `warm` segments are in the local storage
+  - [ ] `cold` segments are stored in a blob storage like (S3, GCP Storage, Azure Blob Storage) 
 - [ ] Indexing system (inverted index, bloom filter, etc)
+- [ ] Segment Compaction system
+- [ ] Segment caching
 
 ## Common
 - [ ] UI for Query
