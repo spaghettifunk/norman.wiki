@@ -25,13 +25,13 @@ This is a non-extensive roadmap for Norman DB
 ## Storage
 - [x] Setup gRPC skeleton for communication with Commander and Broker
 - [x] Setup segment creation (immutability)
-- [ ] Zip each new segment to save space
+- [x] Use Apache Parquet to store new segment to save space
 - [x] Run ingestion jobs
 - [x] Realtime ingestion
 - [ ] Offline ingestion
 - [ ] Setup deep-storage for segments
 - [ ] Tiered storage
-  - [ ] `hot` segments are in memory cache
+  - [ ] `hot` segments are in memory cache - Apache Arrow is sufficient perhaps?
   - [ ] `warm` segments are in the local storage
   - [ ] `cold` segments are stored in a blob storage like (S3, GCP Storage, Azure Blob Storage) 
 - [ ] Indexing system (inverted index, bloom filter, etc)
