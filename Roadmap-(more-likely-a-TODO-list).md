@@ -35,7 +35,8 @@ This is a non-extensive roadmap for Norman DB
   - [ ] `hot` segments are in memory cache - Apache Arrow is sufficient perhaps?
   - [ ] `warm` segments are in the local storage
   - [ ] `cold` segments are stored in a blob storage like (S3, GCP Storage, Azure Blob Storage) 
-- [ ] Indexing system (inverted index, bloom filter, etc)
+- [ ] Indexing system (inverted index, range index, etc)
+- [ ] Bloom/Cuckoo filter implementation
 - [ ] Segment Compaction system
 - [ ] Segment caching
 
